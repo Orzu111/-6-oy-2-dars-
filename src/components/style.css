@@ -1,0 +1,78 @@
+/* Asosiy body */
+body {
+  background: #000;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Navbar */
+nav {
+  position: relative;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+nav ul li button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 10px 15px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover effekti */
+nav ul li button:hover {
+  color: #ff4c4c;
+}
+
+/* Active bo'lgan element */
+nav ul li.active button {
+  color: #ff4c4c;
+}
+
+/* Indicator (chiziq ostida) */
+.active-indicator {
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 70px;
+  height: 3px;
+  background: #ff4c4c;
+  border-radius: 2px;
+  transition: 0.3s ease;
+}
+
+/* Har bir nav elementining joyini olish */
+nav ul li:nth-child(1).active ~ .active-indicator {
+  transform: translateX(0);
+  width: 70px;
+}
+nav ul li:nth-child(2).active ~ .active-indicator {
+  transform: translateX(110px);
+  width: 80px;
+}
+nav ul li:nth-child(3).active ~ .active-indicator {
+  transform: translateX(250px);
+  width: 100px;
+}
+nav ul li:nth-child(4).active ~ .active-indicator {
+  transform: translateX(420px);
+  width: 90px;
+}
+nav ul li:nth-child(5).active ~ .active-indicator {
+  transform: translateX(570px);
+  width: 80px;
+}

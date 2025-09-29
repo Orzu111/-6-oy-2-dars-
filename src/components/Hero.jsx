@@ -1,3 +1,4 @@
+ import Rasm from "../assets/logo.svg"
 const Hero = () => {
   return (
     <section className="flex flex-col-reverse md:flex-row items-center justify-between px-8 py-16 bg-white">
@@ -12,7 +13,7 @@ const Hero = () => {
       </div>
 
       <div className="md:w-1/2 mb-8 md:mb-0 flex justify-center">
-        <img src="/rocket.png" alt="Rocket illustration" className="w-80 h-auto" />
+        <img src={Rasm} alt="Rocket illustration" className="w-80 h-auto" />
       </div>
     </section>
   );
